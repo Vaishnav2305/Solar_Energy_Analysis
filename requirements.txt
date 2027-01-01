@@ -1,0 +1,10 @@
+pandas
+numpy
+openpyxl
+duckdb
+pyarrow
+polars
+matplotlib
+seaborn
+streamlit
+scikit-learn
